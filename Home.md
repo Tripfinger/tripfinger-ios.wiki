@@ -10,7 +10,7 @@ Your operating system should be at least iOS 8.0.
 
 Once you have signed up to be a tester on our [website](https://www.tripfinger.com/beta), you should receive an invitation to become a tester by email within 24 hours. In this email click on the 'Start testing' button, and you will be taken to download the Testflight app. Testflight is an official app from Apple that lets you run test-versions of apps. Once installed, you can download Tripfinger from within Testflight.
 
-![](https://storage.googleapis.com/tripfinger-site-images/testflight2.png)
+![](https://storage.googleapis.com/tripfinger-site-images/testflight2b.png)
 
 ## How to test
 
