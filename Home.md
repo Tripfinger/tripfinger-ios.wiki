@@ -14,6 +14,5 @@ Once you have signed up to be a tester on our [website](https://www.tripfinger.c
 
 You can use the app as you see fit, but if you want to become a qualified tester, and receive a 20$ gift card on iTunes or Amazon at the end of your trip, you should make sure to do the following:
 
-* Fill out this form before or during your trip
 * Make sure to use the app at least a couple of times during your trip, to find places to visit, and to get to these places. To do this, you should download the map and the guide content for the country you visit. If you download more than one country you will be prompted to pay. You can safely confirm purchases, as all in-app content is free for test applications.
-* At the end of your trip, fill in this form
+* At the end of your trip, fill in [this form](http://goo.gl/forms/yAGgzWeWsaRh4NSO2).
